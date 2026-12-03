@@ -50,6 +50,7 @@ This was followed by analysis of the data, dashboard planning, and then final vi
 |  `dashboard-image.jpg`    | Dashboard preview     |
 |  `data.jpg`               | Source data preview   |
 |  `README.md`              | Project information   |
+|  `netflix_users.csv`      | Original source data  |
 
 ## How to Download and Use
 1. Download `excel-dashboard.xlsx`
@@ -75,3 +76,7 @@ https://www.kaggle.com/datasets/arnavsmayan/netflix-userbase-dataset?select=Netf
 is, for an unknown reason, no longer accessible via the given link so it may have migrated under another name, user, or may have been removed from Kaggle.
 
 If curious, feel free to download the original synthetic dataset at [`netflix_users.csv`](netflix_users.csv).
+
+Thank you to the following YouTube creator for guidance on README format:
+https://www.youtube.com/watch?v=1zNpXUyIwVo&list=LL&index=1 
+
